@@ -6,7 +6,7 @@ Fetches data from PokeAPI
 
 Uses async/await for API calls
 
-# Prevents page reloads on search
+Prevents page reloads on search
 
-Tech Stack
+## Tech Stack
 HTML5 / CSS3 / JavaScript (ES6)
